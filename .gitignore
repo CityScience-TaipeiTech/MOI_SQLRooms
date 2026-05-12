@@ -1,0 +1,14 @@
+node_modules/
+/backend/.venv
+/backend/data/*
+!/backend/data/.gitkeep
+
+agent_path_file.json
+
+# 不上傳超大包agent file
+/backend/data
+*.parquet
+
+# 2. 🔥 新增這行：特許 frontend/public 底下的 parquet 通關！
+!/frontend/public/trajectories_final*.parquet
+!/frontend/public/od_arc*.parquet
